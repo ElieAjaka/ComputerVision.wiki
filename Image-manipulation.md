@@ -25,9 +25,10 @@ Translation Matrix
 #        |0 1 Ty|
 
 Rotation Matrix
-#                   |cos0 -sin0|
+------------|cos0 -sin0|
 #    M = 
-#                   |sin0 cos0|
+
+------------|sin0 cos0|
 
 0 - the angle of rotation
 
