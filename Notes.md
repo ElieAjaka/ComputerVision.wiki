@@ -11,3 +11,10 @@ OpenCV uses RBG as its base setting actual order in array is BGR
 When converting to Gray scale from RGB we are changing it from a 3d array to a 2d array.
 
 OpenCV 'split' function splits image into each colour index 
+
+Fonts within openCV
+- FONT_HERSHEY_SIMPLEX, FONT_HERSHEY_PLAIN
+- FONT_HERSHEY_DUPLEX, FONT_HERSHEY_COMPLEX
+- FONT_HERSHEY_TRIPLEX, FONT_HERSHEY_COMPLEX_SMALL
+- FONT_HERSHEY_SCRIPT_SIMPLEX
+- FONT_HERSHEY_SCRIPT_COMPLEX
