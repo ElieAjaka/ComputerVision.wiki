@@ -37,3 +37,7 @@ M =
 openCv does scaling and rotation at the same time
 
 cv2.getRotationMatrix2D(rotation_center_x, rotation_center_y, angle of rotation, scale)
+
+can also use cv2.transpose 
+
+this will rotate 90 deg at a time
