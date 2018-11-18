@@ -12,6 +12,8 @@ When converting to Gray scale from RGB we are changing it from a 3d array to a 2
 
 OpenCV 'split' function splits image into each colour index 
 
+image.shape[:2] - this will take the first 2 elements within the shape array
+
 Fonts within openCV
 - FONT_HERSHEY_SIMPLEX, FONT_HERSHEY_PLAIN
 - FONT_HERSHEY_DUPLEX, FONT_HERSHEY_COMPLEX
