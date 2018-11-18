@@ -20,3 +20,15 @@ collinearity - all the points on one line will remain on that line
 
 for image translations usually use cv2.warpAffine to implement these transformations
 
+Translation Matrix
+#        |1 0 Tx|
+#        |0 1 Ty|
+
+Rotation Matrix
+#        |cos0 -sin0|
+#    M = 
+#        |sin0 cos0|
+
+0 - the angle of rotation
+
+cv2.getRotationMatrix2D(rotation_center_x, rotation_center_y, angle of rotation, scale)
