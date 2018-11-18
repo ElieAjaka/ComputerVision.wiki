@@ -26,10 +26,11 @@ Translation Matrix
 
 Rotation Matrix
 
-------------#|cos0 -sin0|
-#    M = 
+            |cos0 -sin0|
 
-------------#|sin0 cos0|
+M = 
+
+            |sin0 cos0|
 
 0 - the angle of rotation
 
